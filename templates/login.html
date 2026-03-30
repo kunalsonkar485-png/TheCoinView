@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | TheCoinView</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body style="display:flex; justify-content:center; align-items:center; height:100vh;">
+    <div class="container" style="max-width:400px; background:#181a20; padding:40px; border-radius:10px; text-align:center;">
+        <h2 style="color:#f3ba2f">Login</h2>
+        <form method="POST">
+            <input type="text" name="username" placeholder="Username" required style="width:100%; padding:10px; margin:10px 0; background:#2b2f36; border:none; color:white;"><br>
+            <input type="password" name="password" placeholder="Password" required style="width:100%; padding:10px; margin:10px 0; background:#2b2f36; border:none; color:white;"><br>
+            <button type="submit" class="trade-btn" style="width:100%; margin-top:10px;">Login</button>
+        </form>
+        <p style="margin-top:20px;">New user? <a href="/register" style="color:#f3ba2f">Register here</a></p>
+    </div>
+</body>
+</html>
